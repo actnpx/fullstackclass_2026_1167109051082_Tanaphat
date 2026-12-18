@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อฉัน - นายธนภัทร กลิ่นหอม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- เมนูนำทาง -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MyPortfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">ประวัติส่วนตัว</a></li>
+                <li><a href="contact.html" class="active">ติดต่อฉัน</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ส่วนฟอร์มติดต่อ -->
+    <main class="container">
+        <section class="profile-card">
+            <h1>ฟอร์มสำหรับติดต่อ</h1>
+            <p class="subtitle">กรุณากรอกข้อมูลให้ครบถ้วนเพื่อส่งข้อความถึงฉัน</p>
+
+            <!-- ปิดการแจ้งเตือนเริ่มต้นของเบราว์เซอร์ เพื่อให้ script.js ตรวจสอบและแสดง alert เอง -->
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">ชื่อ-นามสกุล:</label>
+                    <input type="text" id="name" name="name" placeholder="กรอกชื่อ-นามสกุลของคุณ">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">หัวข้อ:</label>
+                    <input type="text" id="subject" name="subject" placeholder="เรื่องที่ต้องการติดต่อ">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">ข้อความ:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-submit">ส่งข้อความ</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- เชื่อมต่อ JavaScript สำหรับตรวจสอบฟอร์ม -->
+    <script src="script.js"></script>
+</body>
+</html>
